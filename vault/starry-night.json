@@ -55,6 +55,14 @@
 			"providers": [],
 			"checksum": "sha256:cf3bfd982a8bba9d6f5c175db47d269bb63a7cbba9f29cd0fe9a0f14f54bd1de",
 			"updatedAt": "2026-11-04"
+		},
+		"0.2.0": {
+			"artifacts": [
+				"https://github.com/spicetify/modules/releases/download/starry-night@0.2.0/starry-night@0.2.0.zip"
+			],
+			"providers": [],
+			"checksum": "sha256:b1ee9cc699026da303ddac9ea3a16ca78793bc104bb5055c00e392acf800793f",
+			"updatedAt": "2026-12-09"
 		}
 	},
 	"metadata": {
