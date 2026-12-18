@@ -27,7 +27,8 @@
 		},
 		"2.0.3": {
 			"artifacts": [
-				"https://github.com/Golevka2001/section-marker-rev/releases/download/section-marker-rev@2.0.3/section-marker-rev@2.0.3.zip"
+				"https://github.com/Golevka2001/section-marker-rev/releases/download/section-marker-rev@2.0.3/section-marker-rev@2.0.3.zip",
+				"https://github.com/spicetify/modules/releases/download/mirror/section-marker-rev/section-marker-rev@2.0.3.zip"
 			],
 			"checksum": "sha256:33f636bef08be130e373e96a45eafe688f3e732cf9a363e2f037e4d3519b9760",
 			"updatedAt": "2026-12-10"
